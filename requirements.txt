@@ -1,0 +1,9 @@
+torch
+timm
+transformers
+peft
+huggingface_hub
+mediapipe
+opencv-python-headless
+pillow
+numpy
